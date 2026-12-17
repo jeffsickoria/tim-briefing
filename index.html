@@ -1498,7 +1498,7 @@ partnerRecords.forEach(([source_org,title,url],i)=>db.source_register.push({sour
 const all=db.source_register, byId=Object.fromEntries(all.map(s=>[s.source_id,s])), ids=s=>[...new Set((s.match(/\d{3}/g)||[]).map(n=>'S'+n).filter(n=>byId[n]))]
 const icons=['M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0','M5 20h14q2 0 2-3V6q0-4-9-4T3 6v11q0 3 2 3v2m14-2v2M3 6h18M3 13h18M7 16v1m10-1v1M12 6v7','M9 18c0-5-4-4-4-10a7 7 0 0 1 14 0c0 6-4 5-4 10ZM10 22h4M12 17v-6m-2-2 2 2 2-2','M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3ZM9 3v15m6-12v15']
 const icon=i=>`<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[i]}"/></svg>`
-const nav=['Vision','Innovations','Innovation Office','Research','About Jeff'],routes=['home','portfolio','office','library','experience']
+const nav=['Vision','Innovations','Innovation Office','Research','About the Author'],routes=['home','portfolio','office','library','experience']
 
 
 
@@ -1625,7 +1625,7 @@ if(kind==='MTA initiatives'||kind==='Peer programs') for(let el of document.quer
 }
 function experience(){
  return `<article class="profile">
- <section class="bioHero"><small>Jeff Sickoria</small><h1>From vision to execution</h1>
+ <section class="bioHero"><small>About the Author</small><h1>Jeff Sickoria</h1>
  <p>I’m a technology and operations leader who has delivered in some of the most demanding environments on Earth and beyond. My work has spanned shipboard networks in Antarctica and the Arctic, systems engineering for nuclear command, control, and communication, and NASA mission communications for human spaceflight.</p>
  <p>I’ve led workforce development across the Coast Guard and managed experiential marketing campaigns throughout the Mid-Atlantic. I also founded a national nonprofit that has helped raise more than $2 million for communities across the country through partnerships with volunteers and sponsors.</p></section>
  <section class="bioClose"><h2>What I’d bring to MTA</h2><p>I’d start with the people who run and ride the system every day. My role would be to bring the right partners together, give promising ideas a fair test and show people what changed because they spoke up.</p><div style="display:flex;flex-wrap:wrap;gap:12px 28px"><a class="more" href="#office">Inside the Innovation Office →</a><a href="https://jeffsickoria.github.io/" target="_blank" rel="noopener noreferrer">Explore my other projects ↗</a></div></section></article>`
